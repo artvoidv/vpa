@@ -21,7 +21,12 @@ printarr(int *a, size_t s)
 int
 multiply_array(int *a, size_t s, int f)
 {
-	if (!a || !s || !f) return 1;
+	if (!a || !s) return 1;
+	if (!f) {
+		for (size_t j = 0; j < s; ++j)
+			a[j] = 0;
+		return 0;
+	}
 	size_t i;
 	i = 0;
 	for (; i < s; ++i) {
@@ -31,7 +36,6 @@ multiply_array(int *a, size_t s, int f)
 	}
 	return 0;
 fail:
-	if (i == 0) return 1;
 	while (i > 0)
 		a[i--] /= f;
 	return 1;
