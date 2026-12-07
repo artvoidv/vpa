@@ -22,7 +22,7 @@ main(void)
 	getfromcin(a);
  	std::printf("Введите значение b: ");
 	getfromcin(b);
-	std::printf("Изначальные значения: %p:%d\t%p:%d\n", (void *)&a, a, (void *)&b, b);
+	std::printf("Изначальные значения:           %p:%d\t%p:%d\n", (void *)&a, a, (void *)&b, b);
 	_swap(&a, &b);
 	std::printf("Значения после функции _swap(): %p:%d\t%p:%d\n", (void *)&a, a, (void *)&b, b);
 	return 0;

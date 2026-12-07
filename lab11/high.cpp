@@ -49,7 +49,7 @@ main(void)
 	do {
 		std::printf(" %d ", arr[0]);
 		arr += step;
-	} while (arr <= end); // shouldnt segfault
+	} while (arr <= end);
 	std::putchar('\n');
 	std::free(o);
 	return 0;
