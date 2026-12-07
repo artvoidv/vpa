@@ -2,7 +2,9 @@
 #define UTIL_H 1
 #ifdef __cplusplus
 
+#include <iostream>
 #include <cstddef>
+#include <cstdio>
 
 #ifdef CINRETVAR
 #ifdef FAILMSG
