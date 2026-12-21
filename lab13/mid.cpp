@@ -12,8 +12,8 @@ class str
 		char *s = NULL;
 		size_t lenght = 0;
 		size_t capacity = 0;
-		int initstr(void); /* initializy arr with 1 capacity */
-		int realstr(size_t s); /* reallocates with size_t ceiled to power of two, size_t s shouldn't include lenght or capacity */
+		int initstr(void);
+		int realstr(size_t s);
 	public:
 		int scat(const char *app);
 		int scat(std::string app);
